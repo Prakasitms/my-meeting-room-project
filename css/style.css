@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;500&display=swap');
+
+body{
+    font-family: 'Poppins', sans-serif , 'Prompt', sans-serif;;
+    background: #363949;
+}
+/*------------ Login container ------------*/
+.box-area{
+    width: 930px;
+}
+/*------------ Right box ------------*/
+.right-box{
+    padding: 40px 30px 40px 40px;
+}
+/*------------ Custom Placeholder ------------*/
+::placeholder{
+    font-size: 16px;
+}
+.rounded-4{
+    border-radius: 20px;
+}
+.rounded-5{
+    border-radius: 30px;
+}
+
+.avatar{
+	text-align: center;
+	
+}
+.avatar img{
+	width:30%;
+}
+
+.login-content{
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	text-align: center;
+}
+
+form{
+	width: 360px;
+}
+
+
+.login-content .input-div{
+	position: relative;
+    display: grid;
+    grid-template-columns: 7% 93%;
+    margin: 25px 0;
+    padding: 5px 0;
+    border-bottom: 2px solid #d9d9d9;
+}
+
+.login-content .input-div.one{
+	margin-top: 10px;
+}
+
+.i{
+	color: #d9d9d9;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.i i{
+	transition: .3s;
+}
+
+.input-div > div{
+    position: relative;
+	height: 45px;
+}
+
+.input-div > div > h5{
+	
+	position: absolute;
+	left: 10px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #999;
+	font-size: 18px;
+	transition: .3s;
+}
+
+.input-div:before, .input-div:after{
+	content: '';
+	position: absolute;
+	bottom: -2px;
+	width: 0%;
+	height: 2px;
+	background:linear-gradient(to right, #f84d4c, #cb519f);
+	transition: .4s;
+}
+
+.input-div:before{
+	right: 50%;
+}
+
+.input-div:after{
+	left: 50%;
+}
+
+.input-div.focus:before, .input-div.focus:after{
+	width: 50%;
+}
+
+.input-div.focus > div > h5{
+	top: -5px;
+	font-size: 14px;
+}
+
+.input-div.focus > .i > i{
+	color: #f84d4c;
+}
+
+.input-div > div > input{
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 90%;
+	height: 100%;
+	border: none;
+	outline: none;
+	background: none;
+	padding: 0.5rem 0.7rem;
+	font-size: 1.2rem;
+	color: #f6f6f9;
+}
+
+.input-div.pass{
+	margin-bottom: 20px;
+}
+
+a{
+	display: block;
+	text-align: right;
+	text-decoration: none;
+	color: #999;
+	font-size: 0.9rem;
+	transition: .3s;
+}
+
+a:hover{
+	color: #f84d4c;
+}
+
+.btn{
+	display: block;
+	width: 100%;
+	height: 50px;
+	border-radius: 25px;
+	outline: none;
+	border: none;
+	background-image: linear-gradient(to right, #f84d4c, #cb519f);
+	background-size: 200%;
+	font-size: 1.2rem;
+	color: #fff;
+	text-transform: uppercase;
+	margin: 1rem 0;
+	cursor: pointer;
+	transition: .5s;
+}
+.btn:hover{
+	background-position: right;
+}
+
+
+
+/*------------ For checked ------------*/
+
+
+:root {
+	--dark: linear-gradient(to right, #f84d4c, #cb519f);
+    
+}
+.form-group {
+	margin-bottom: 16px;
+	
+    
+}
+.form-group:last-child {
+	margin-bottom: 0;
+}
+.form-group input {
+	display: none;
+}
+
+label {
+	display: flex;
+	align-items: center;
+	grid-gap: 16px;
+	color: #999999;
+	font-size: 14px;
+}
+label .checkbox {
+	cursor: pointer;
+	width: 20px;
+	height: 20px;
+	background: linear-gradient(to right, #f84d4c, #cb519f);
+	border-radius: 4px;
+	position: relative;
+	transition: .2s ease;
+	transition-delay: .2s;
+}
+label .checkbox::before {
+	content: '';
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	right: 2px;
+	bottom: 2px;
+	background: #fff;
+	border-radius: 2.5px;
+	transition: .2s ease;
+	transition-delay: .2s;
+}
+.form-group input:checked + label .checkbox::before {
+	top: 10px;
+	left: 10px;
+	right: 10px;
+	bottom: 10px;
+	border-radius: 50%;
+	transition-delay: 0s;
+}
+.form-group input:checked + label .checkbox {
+	background: var(--dark);
+	transition-delay: 0s;
+}
+label .checkbox .check {
+	display: block;
+	width: 12px;
+	height: 6px;
+	position: absolute;
+	top: 6px;
+	left: 50%;
+	transform: translateX(-50%) rotateZ(-45deg);
+}
+label .checkbox .check::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 2px;
+	height: 0;
+	background: #fff;
+	transition: .2s ease;
+	transition-delay: .2s;
+}
+label .checkbox .check::after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 0;
+	height: 2px;
+	background: #fff;
+	transition: .2s ease;
+	transition-delay: 0s;
+}
+.form-group input:checked + label .checkbox .check::before {
+	height: 100%;
+	transition-delay: .1s;
+}
+.form-group input:checked + label .checkbox .check::after {
+	width: 100%;
+	transition-delay: .2s;
+}
+
+/*------------ For small screens------------*/
+@media only screen and (max-width: 768px){
+	.box-area{
+	   margin: 0 10px;
+	}
+	.left-box{
+	   height: 100px;
+	   overflow: hidden;
+	}
+	.right-box{
+	   padding: 20px;
+	}
+	
+}
+
+.gradient-border {
+	--border-width: 3px;
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	background: #222;
+	border-radius: var(--border-width);
+  
+	&::after {
+	  position: absolute;
+	  content: "";
+	  top: calc(-1 * var(--border-width));
+	  left: calc(-1 * var(--border-width));
+	  z-index: -1;
+	  width: calc(100% + var(--border-width) * 2);
+	  height: calc(100% + var(--border-width) * 2);
+	  background: linear-gradient(
+		60deg,
+		hsl(234, 16%, 36%),
+		hsl(234, 17%, 37%),
+		hsl(234, 18%, 38%),
+		hsl(234, 19%, 39%)
+	  );
+	  background-size: 300% 300%;
+	  background-position: 0 50%;
+	  border-radius: calc(2 * var(--border-width));
+	  animation: moveGradient 3s alternate infinite;
+	}
+  }
+  
+  @keyframes moveGradient {
+	50% {
+	  background-position: 100% 50%;
+	}
+  }
